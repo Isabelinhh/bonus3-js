@@ -1,0 +1,78 @@
+/* Missão Oficial:
+Desenvolver uma aplicação web hospedada no GitHub Pages que utiliza a lógica de programação para simular a Astrologia Solar.
+1. Input: Solicitar a Data de Nascimento do usuário via interface.
+2. Lógica: Utilizar blocos condicionais (if/else ou switch) com operadores lógicos para calcular o Signo do Zodíaco correspondente ao intervalo de datas.
+3. Output: Exibir dinamicamente na tela o Cavaleiro de Ouro regente daquele signo, com uma breve descrição de seu poder. */
+
+body {
+    background: #ffffff;
+    color: #0a0606;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+.container {
+    background: rgba(224, 223, 223, 0.7);
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 32px 24px;
+    box-shadow: 0 4px 24px rgba(146, 127, 18, 0.533);
+    
+    
+    
+}
+h1 {
+    color: #e6cd42;
+    margin-bottom: 24px;
+    
+}
+input[type="date"] {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    margin: 8px 0 16px 0;
+    font-size: 1rem;
+}
+button {
+    background: linear-gradient(90deg, #ffd700 0%, #fff8b0 100%);
+    color: #7a6600;
+    border: 2px solid #e6cd42;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 16px;
+    box-shadow: 0 0 12px 2px #ffe06699, 0 2px 8px #bfa60044;
+    text-shadow: 1px 1px 2px #fffbe6;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+button:hover {
+    background: linear-gradient(90deg, #ffe066 0%, #ffd700 100%);
+    box-shadow: 0 0 24px 4px #ffe066cc, 0 4px 16px #bfa60066;
+}
+#resultado {
+    margin-top: 24px;
+    padding: 16px;
+    background: #ffe066;
+    border-radius: 8px;
+    min-height: 60px;
+}
+h2, h3 {
+    margin: 0 0 8px 0;
+}
+p {
+    margin: 0;
+}
+
+.cavaleiro-imagem {
+    display: block;
+    margin: 32px auto 0 auto;
+    max-width: 320px;
+    width: 60%;
+    height: auto;
+  
+    border-radius: 16px;
+}
+
